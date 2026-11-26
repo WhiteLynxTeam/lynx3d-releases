@@ -3,6 +3,14 @@
 Releases of **Lynx3D** by White Lynx Team: the app (Lynx3D.apk, Lynx3D-Extended.apk) and the depth models
 the app downloads on demand to build 3D on the phone.
 
+## Latest app release
+
+**Lynx3D 0.5.5**
+
+- [Lynx3D (Free)](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/latest/download/Lynx3D.apk)
+- [Lynx3D Extended](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/latest/download/Lynx3D-Extended.apk)
+- [Release notes](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/tag/v0.5.5)
+
 ## Depth models
 
 | File | Model | License |
