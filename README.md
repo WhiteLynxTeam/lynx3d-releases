@@ -5,11 +5,11 @@ the app downloads on demand to build 3D on the phone.
 
 ## Latest app release
 
-**Lynx3D 0.5.9**
+**Lynx3D 0.5.10**
 
 - [Lynx3D (Free)](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/latest/download/Lynx3D.apk)
 - [Lynx3D Extended](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/latest/download/Lynx3D-Extended.apk)
-- [Release notes](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/tag/v0.5.9)
+- [Release notes](https://github.com/WhiteLynxTeam/lynx3d-releases/releases/tag/v0.5.10)
 
 ## Depth models
 
